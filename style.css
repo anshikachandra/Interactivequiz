@@ -1,0 +1,90 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background:#000000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.quiz-container {
+    background:#fff;
+    padding:30px;
+    width:100%;
+    max-width:450px;
+    border-radius:15px;
+    box-shadow:0 4px 22px rgba(0,0,0,0.08);
+}
+
+.quiz-title {
+    text-align:center;
+    margin-bottom:20px;
+    font-size:28px;
+    color:#222;
+}
+
+.question {
+    font-size:20px;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.answers {
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.answer-btn {
+    padding:12px 15px;
+    border:none;
+    border-radius:8px;
+    background:#eee;
+    cursor:pointer;
+    transition:0.25s;
+    font-size:16px;
+}
+
+.answer-btn:hover {
+    background:#dcdcdc;
+}
+
+.answer-btn.correct {
+    background:#2ecc71;
+    color:#fff;
+}
+
+.answer-btn.wrong {
+    background:#e74c3c;
+    color:#fff;
+}
+
+.next-btn {
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    background:#3498db;
+    border:none;
+    border-radius:8px;
+    color:#fff;
+    cursor:pointer;
+    display:none;
+}
+
+.progress-wrapper {
+    margin-top:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.score, .progress {
+    font-size:14px;
+    color:#444;
+}
